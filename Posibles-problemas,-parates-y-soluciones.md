@@ -12,8 +12,8 @@ Al instalar phppgadmin se instala una version de php5, considerar que esta puede
 
 Seria el mensaje de error que surge por este conflicto de versiones.
 
-**_SOLUCION: Deshabilitar el modulo de la version que no se desea usar_**
+**SOLUCION:** _deshabilitar el modulo de la version que no se desea usar_
 
-> * Check how many php you have installed and which one is required/enabled in your apache by locating directory : ls /etc/apache2/mods-enabled
-* Disable php module which is not required.In my case it was php5(I have to use php7.1 instead of php5), so type : a2dismod php5
-* Then restart your apache server : /etc/init.d/apache2 restart
+> * Check how many php you have installed and which one is required/enabled in your apache by locating directory : _ls /etc/apache2/mods-enabled_
+* Disable php module which is not required.In my case it was php5(I have to use php7.1 instead of php5), so type : _a2dismod php5_
+* Then restart your apache server : _/etc/init.d/apache2 restart_
