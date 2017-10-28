@@ -7,5 +7,5 @@ Al instalar phppgadmin se instala una version de php5, considerar que esta puede
 >  Output of config test was:
 >  Segmentation fault (core dumped)
 >  Action 'configtest' failed.
->  The Apache error log may have more information. <
+>  The Apache error log may have more information.
 Seria el mensaje de error que surge por este conflicto de versiones.
