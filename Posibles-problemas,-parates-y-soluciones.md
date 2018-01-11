@@ -18,3 +18,5 @@ Seria el mensaje de error que surge por este conflicto de versiones.
 > * Deshabilitar el modulo que no se va usar, en mi caso php5 : _a2dismod php5_
 > * Reiniciar el servidor : _/etc/init.d/apache2 restart_
 
+### Problemas con la DB y mapeo
+Al crear las entidades tener cuidado con los nombres que se le asignan, debido a que estos pasan a miniscula cuando tienen que ser pasados a tabla en Postgre, asi que lo mjor es asinar nombresen minisculas.
